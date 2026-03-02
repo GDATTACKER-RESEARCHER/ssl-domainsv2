@@ -1,0 +1,4 @@
+ssl-domainsv2
+ssl_domains_v2
+*.txt
+!README.md
