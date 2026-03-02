@@ -60,9 +60,3 @@ subfinder -d example.com -silent | ./ssl-domainsv2 -unique -silent -o subs.txt
 3. If 443 fails → falls back to **port 80**
 4. If both fail → domain is silently skipped
 5. Common CDN domains are filtered by default (`-include-cdn` to keep them)
-
-## Progress bar
-
-```
-[>] 1247/5000 (24.9%) | Left: 3753 | Rate: 312/s | ETA: 12s | Found: 8432
-```
